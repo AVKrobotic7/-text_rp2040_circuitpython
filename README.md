@@ -1,6 +1,6 @@
 # 🚀 PATRIOT (Part 1) — RP2040-Zero & OLED 128×32 Display Engine (CircuitPython)
 
-**Author:** Oleksii Volodymyrovych Kravchenko (**AVKROBOTICS**)  
+**Author:**  (**AVKROBOTICS**)  
 **Date:** March 30, 2024 | Kyiv, Ukraine  
 **Platform:** Waveshare **RP2040-Zero** (Dual-Core Arm Cortex-M0+ @ 133 MHz, 264 KB SRAM, 2 MB Flash) + **OLED 128×32** (SSD1306 I2C)
 
@@ -10,7 +10,7 @@
 
 | RP2040 ↔ OLED 128×32 I2C Wiring Schematic |
 | :---: |
-| ![RP2040 OLED 128x32 Schematic](docs/rp2040_oled_schematic.png) |
+| ![RP2040 OLED 128x32 Schematic](docs/rp2040_oled_schematic.png) || ![RP2040 OLED 128x32 Schematic](docs/OLED.png) |
 
 ---
 
