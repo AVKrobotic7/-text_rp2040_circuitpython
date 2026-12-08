@@ -8,9 +8,9 @@
 
 ## 📸 Electrical Schematic & Hardware Setup
 
-| RP2040 ↔ OLED 128×32 I2C Wiring Schematic |
-| :---: |
-| ![RP2040 OLED 128x32 Schematic](docs/rp2040_oled_schematic.png) || ![RP2040 OLED 128x32 Schematic](docs/OLED.png) |
+| RP2040 ↔ OLED 128×32 I2C Wiring Schematic | Live OLED 128×32 Display Output |
+| :---: |:---: |
+| ![RP2040 OLED 128x32 Schematic](docs/rp2040_oled_schematic.png) | ![Live OLED 128x32 Display](docs/OLED.png) |
 
 ---
 
